@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design System - Color Palette from design.md */
+:root {
+  /* Primary Colors */
+  --primary-green: #10B981;
+  --primary-green-hover: #059669;
+  --primary-green-light: #D1FAE5;
+  
+  /* Accent Colors */
+  --accent-yellow: #FACC15;
+  --accent-orange: #F97316;
+  
+  /* Grayscale */
+  --gray-50: #F9FAFB;
+  --gray-100: #F3F4F6;
+  --gray-400: #9CA3AF;
+  --gray-500: #6B7280;
+  --gray-700: #374151;
+  --gray-800: #1F2937;
+  --gray-900: #111827;
+  
+  /* Utility */
+  --whatsapp: #25D366;
+  
+  /* Font Families */
+  --font-playfair: var(--font-playfair);
+}
+
+/* Base Styles */
+body {
+  background: white;
+  color: var(--gray-900);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
